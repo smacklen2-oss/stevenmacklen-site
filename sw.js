@@ -1,4 +1,4 @@
-const CACHE_NAME = "stevenmacklen-shell-v16";
+const CACHE_NAME = "stevenmacklen-shell-v17";
 const SHELL = ["/", "/index.html", "/manifest.webmanifest"];
 
 self.addEventListener("install", (event) => {

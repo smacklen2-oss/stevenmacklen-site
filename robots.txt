@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://stevenmacklen.com/sitemap.xml
+Sitemap: https://thebiggerandbetterhunt.com/sitemap.xml
